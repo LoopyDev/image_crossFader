@@ -1,0 +1,56 @@
+﻿  Scanning sources for module dependencies...
+  main.cpp
+  ofApp.cpp
+C:\Users\matec\Documents\of_v0.12.1_vs_64_release\addons\ofxDatGui\src\components\ofxDatGuiTextInputField.h(173,38): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/ofApp.cpp')
+  
+C:\Users\matec\Documents\of_v0.12.1_vs_64_release\addons\ofxDatGui\src\components\ofxDatGuiSlider.h(334,23): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/ofApp.cpp')
+  
+C:\Users\matec\Documents\of_v0.12.1_vs_64_release\addons\ofxDatGui\src\components\ofxDatGuiSlider.h(337,31): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/ofApp.cpp')
+  
+C:\Users\matec\Documents\of_v0.12.1_vs_64_release\addons\ofxDatGui\src\components\ofxDatGuiTextInputField.h(173,38): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/main.cpp')
+  
+C:\Users\matec\Documents\of_v0.12.1_vs_64_release\addons\ofxDatGui\src\components\ofxDatGuiSlider.h(334,23): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/main.cpp')
+  
+C:\Users\matec\Documents\of_v0.12.1_vs_64_release\addons\ofxDatGui\src\components\ofxDatGuiSlider.h(337,31): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/main.cpp')
+  
+C:\Users\matec\Documents\of_v0.12.1_vs_64_release\addons\ofxDatGui\src\components\ofxDatGuiScrollView.h(74,77): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/ofApp.cpp')
+  
+C:\Users\matec\Documents\of_v0.12.1_vs_64_release\addons\ofxDatGui\src\components\ofxDatGuiScrollView.h(182,31): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/ofApp.cpp')
+  
+C:\Users\matec\Documents\of_v0.12.1_vs_64_release\addons\ofxDatGui\src\components\ofxDatGuiGroups.h(397,41): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/ofApp.cpp')
+  
+C:\Users\matec\Documents\of_v0.12.1_vs_64_release\addons\ofxDatGui\src\components\ofxDatGuiGroups.h(456,44): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/ofApp.cpp')
+  
+C:\Users\matec\Documents\of_v0.12.1_vs_64_release\addons\ofxDatGui\src\components\ofxDatGuiGroups.h(492,33): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/ofApp.cpp')
+  
+C:\Users\matec\Documents\of_v0.12.1_vs_64_release\addons\ofxDatGui\src\components\ofxDatGuiScrollView.h(74,77): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/main.cpp')
+  
+C:\Users\matec\Documents\of_v0.12.1_vs_64_release\addons\ofxDatGui\src\components\ofxDatGuiScrollView.h(182,31): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/main.cpp')
+  
+C:\Users\matec\Documents\of_v0.12.1_vs_64_release\addons\ofxDatGui\src\components\ofxDatGuiGroups.h(397,41): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/main.cpp')
+  
+C:\Users\matec\Documents\of_v0.12.1_vs_64_release\addons\ofxDatGui\src\components\ofxDatGuiGroups.h(456,44): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/main.cpp')
+  
+C:\Users\matec\Documents\of_v0.12.1_vs_64_release\addons\ofxDatGui\src\components\ofxDatGuiGroups.h(492,33): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/main.cpp')
+  
+LINK : warning LNK4075: ignoring '/INCREMENTAL' due to '/FORCE' specification
+     Creating library bin\holdingSlide_crossFader_debug.lib and object bin\holdingSlide_crossFader_debug.exp
+  holdingSlide_crossFader.vcxproj -> C:\Users\matec\Documents\of_v0.12.1_vs_64_release\apps\myApps\holdingSlide_crossFader\bin\holdingSlide_crossFader_debug.exe
+  File not found - *.dll
+  0 File(s) copied

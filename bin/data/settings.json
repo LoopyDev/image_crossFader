@@ -1,0 +1,17 @@
+{
+    "bezX1": 0.800000011920929,
+    "bezX2": 0.30000001192092896,
+    "bezY1": 0.0,
+    "bezY2": 1.0,
+    "easingMode": 1,
+    "exportFolder": "C:\\Users\\matec\\Desktop\\testFade\\eased_30fps",
+    "exportFrames": 30,
+    "exportHeight": 1716,
+    "exportPrefix": "fade_",
+    "exportWidth": 4096,
+    "fadeMode": 1,
+    "fitMode": 0,
+    "imageAPath": "C:\\Users\\matec\\Downloads\\Board2 (2).png",
+    "imageBPath": "C:\\Users\\matec\\Downloads\\Board1 (1).png",
+    "softnessPct": 50.0
+}
